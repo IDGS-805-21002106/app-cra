@@ -45,7 +45,7 @@ function Carrusel() {
           <div className="carousel-item active">
             <img src="/assets/farmacia.jpg" className="d-block w-100 rounded" alt="Medicinas" style={{ height: "350px", objectFit: "cover" }} />
             <div className="carousel-caption d-none d-md-block">
-              <h5>Bienvenido</h5>
+              <h5>Bienvenidoo</h5>
               <p>La mejor atención para ti y tu familia.</p>
             </div>
           </div>
